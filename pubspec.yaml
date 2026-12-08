@@ -1,0 +1,44 @@
+name: clientes_omv
+description: "Aplicación móvil para clientes OMV - gestión de consumo, planes y recargas."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  percent_indicator: ^4.2.3
+  google_fonts: ^6.2.1
+  # Estado global
+  provider: ^6.1.2
+  # Almacenamiento local
+  shared_preferences: ^2.3.4
+  # Autenticación biométrica
+  local_auth: ^2.3.0
+  # Skeleton loaders
+  shimmer: ^3.0.0
+  # Generación de PDF
+  pdf: ^3.11.2
+  printing: ^5.13.4
+  # Utilidades
+  path_provider: ^2.1.5
+  intl: ^0.20.2
+  # Compartir archivos
+  share_plus: ^10.1.4
+  # Animaciones
+  flutter_animate: ^4.5.2
+  smooth_page_indicator: ^1.2.0+3
+  quick_actions: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
